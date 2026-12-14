@@ -37,6 +37,7 @@ The idea is to allow suppliers to compete by offering better prices while mainta
 - `backend/` — Server-side application
 - `README.md` — Project documentation
 - `.gitignore` — Files excluded from version control
+- `docs` - System design and database docs
 
 # Project Status
 
