@@ -166,3 +166,6 @@ def submit(number: int, q: Quote):
                 db.execute("INSERT INTO extensions VALUES(?,?,?,?)",
                            (bid.lastrowid, a["rule"], close, end))
         return {"id": bid.lastrowid}
+@app.get("/")
+def home():
+    return {"message": "RFQ backend is running successfully"}

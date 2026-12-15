@@ -3,9 +3,12 @@
 __pycache__/
 *.pyc
 
-# Node.js
+# Frontend
 node_modules/
 dist/
+
+# Database
+backend/*.db*
 
 # Environment variables
 .env
@@ -17,4 +20,7 @@ dist/
 
 # Logs
 *.log
-backend/*.db*
+
+# Editor
+.vscode/
+.idea/
